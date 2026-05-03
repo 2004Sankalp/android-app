@@ -1,0 +1,37 @@
+# Built with Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android generated
+bin/
+gen/
+out/
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Proguard
+proguard/
+
+# Android Keystore file
+*.jks
+*.keystore
+
+# Google Services (firebase)
+google-services.json
+
+# Large binary model - add manually
+# app/src/main/assets/civic_action_model.tflite
